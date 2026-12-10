@@ -25,6 +25,7 @@ from tests.utils import generate_dummy_waveform
         ("emotion2vec+", "base"),
         ("higgs-audio", "v2"),
         ("hubert", "base"),
+        ("hubert-ja", "base"),
         ("mimi", "base"),
         ("next-tdnn", "light"),
         ("r-spin", "wavlm-32"),

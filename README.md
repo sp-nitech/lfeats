@@ -55,6 +55,8 @@ pip install git+https://github.com/sp-nitech/lfeats.git@master
 | `hubert` | `base` | 12 | 768 | [arXiv](https://arxiv.org/abs/2106.07447) | [GitHub](https://github.com/facebookresearch/fairseq/tree/main/examples/hubert) | [🤗](https://huggingface.co/facebook/hubert-base-ls960) |
 | | `large` | 24 | 1024 | | | [🤗](https://huggingface.co/facebook/hubert-large-ll60k) |
 | | `xlarge` | 48 | 1280 | | | [🤗](https://huggingface.co/facebook/hubert-xlarge-ll60k) |
+| `hubert-ja` | `base` | 12 | 768 | [arXiv](https://arxiv.org/abs/2404.01657) | | [🤗](https://huggingface.co/yky-h/japanese-hubert-base) |
+| | `large` | 24 | 1024 | | | [🤗](https://huggingface.co/yky-h/japanese-hubert-large) |
 | `r-spin` | `wavlm-32` | 12 | 768 | [arXiv](https://arxiv.org/abs/2311.09117) | [GitHub](https://github.com/vectominist/rspin) | |
 | | `wavlm-64` | 12 | 768 | | | |
 | | `wavlm-128` | 12 | 768 | | | |
